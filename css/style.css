@@ -64,6 +64,8 @@ table{width:100%;border-collapse:collapse;font-size:.9rem}
 th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{color:var(--muted);font-weight:600;font-size:.8rem;white-space:nowrap}
 .table-box{overflow-x:auto;margin:0 -4px}
+/* 狭い画面で場所名が1文字ずつ縦に折り返さないよう、表は横スクロールにする（規約ページの表は除く） */
+.table-box:not(.legal .table-box) th,.table-box:not(.legal .table-box) td{white-space:nowrap}
 td.num,th.num{text-align:right;white-space:nowrap}
 .muted{color:var(--muted)}
 .pos{color:var(--good)}.neg{color:var(--bad)}
